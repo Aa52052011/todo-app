@@ -136,7 +136,7 @@ todo-app/
 
 1. 访问 [render.com](https://render.com)，用 GitHub 登录
 2. 点击 **New → Web Service**
-3. 连接仓库：`1520304347/todo-app`
+3. 连接仓库：`Aa52052011/todo-app`
 4. 配置：
    - **Name:** `todo-app-api`
    - **Environment:** Node
@@ -153,7 +153,7 @@ todo-app/
 
 1. 访问 [vercel.com](https://vercel.com)，用 GitHub 登录
 2. 点击 **Add New → Project**
-3. 选择仓库：`1520304347/todo-app`
+3. 选择仓库：`Aa52052011/todo-app`
 4. **Framework Preset** 选择 Vite
 5. **Environment Variables** 添加：
    - `VITE_API_URL` = 你的 Render 后端地址（如 `https://todo-app-api.onrender.com`，不要末尾斜杠）
